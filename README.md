@@ -35,15 +35,15 @@ uv sync
 Copy `.env.example` to `.env` and fill in what you need (API keys, LLM configuration), then:
 
 ```bash
-uv run sqmkit run https://github.com/owner/repo # evaluate remote repository
+uv run sqmkit quality-models # list bundled quality models
+
+uv run sqmkit run oss-adoption https://github.com/owner/repo # evaluate remote repository
 
 uv run sqmkit run oss-adoption ./path/to/repo # evaluate local repository
 
 uv run sqmkit run oss-adoption ./repo-a ./repo-b # evaluate multiple repositories in one run
 
-uv run sqmkit run --json https://github.com/owner/repo > report.json # JSON output
-
-uv run sqmkit quality-models # list bundled quality models
+uv run sqmkit run oss-adoption --json https://github.com/owner/repo > report.json # JSON output
 
 uv run sqmkit run --help # command help
 
